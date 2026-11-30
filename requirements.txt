@@ -1,0 +1,11 @@
+tensorflow
+tensorflow-datasets
+importlib_resources
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+joblib
+ipykernel
